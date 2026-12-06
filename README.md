@@ -1,90 +1,68 @@
-<h1 align="center">Hi, I'm Hoang Anh 👋</h1>
+# Hi, I'm Hoang Anh 👋
 
-<p align="center">
-  <strong>IT Student at HCMUTE · Software Engineering · AI · Interactive 3D</strong>
-</p>
+**IT Student at HCMUTE**
 
-<p align="center">
-  I enjoy building practical software, exploring how systems work, and creating interactive experiences — from mobile applications to real-time 3D environments.
-</p>
+I'm exploring **Software Engineering, AI, and Interactive 3D** through hands-on projects.
 
----
+I enjoy understanding how systems work, experimenting with new technologies, and turning ideas into working prototypes. My current interests span application development, computer vision, software architecture, and interactive experiences.
 
-## About Me
+## Areas of Interest
 
-I'm an Information Technology student at Ho Chi Minh City University of Technology and Education (HCMUTE), interested in **Software Engineering**, **Artificial Intelligence**, and **interactive applications**.
-
-I learn through hands-on projects: understanding requirements, exploring architecture and data flow, testing behavior, and improving a solution through iteration. I'm currently strengthening my programming and software engineering foundations while gradually developing my knowledge of AI and machine learning.
-
-## Current Focus
-
-- **Software Engineering:** Kotlin/Android, Java/Spring Boot, Python, API design, databases, testing, and maintainable application structure.
-- **AI & Machine Learning:** rebuilding the programming and mathematical foundations needed to understand ML, LLM-based applications, and model evaluation.
-- **Interactive 3D:** Three.js, TypeScript, procedural terrain experiments, and Blender workflows.
-- **Engineering Practice:** reading unfamiliar code, debugging, validating AI-assisted implementations, and documenting technical decisions.
-
-## Technologies & Tools
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Java, Kotlin, Python, JavaScript, TypeScript, SQL |
-| Mobile | Android, Jetpack Compose |
-| Backend & APIs | Spring Boot, REST APIs |
-| Databases | PostgreSQL, SQLite, SQL Server |
-| 3D & Graphics | Three.js, Blender |
-| Computer Vision | OpenCV, MediaPipe, NumPy |
-| Testing & Tools | Git, GitHub, pytest, JUnit, Node.js |
-
-*These technologies reflect hands-on project experience and ongoing learning. My familiarity varies across tools and topics.*
+- **Software Engineering** — application architecture, backend development, APIs, and maintainable code.
+- **AI & Computer Vision** — exploring gesture recognition, visual processing, and AI-powered applications.
+- **Interactive 3D** — procedural geometry, terrain generation, rendering, and 3D asset workflows.
+- **Android Development** — Kotlin, Jetpack Compose, and modern Android application architecture.
 
 ## Selected Projects
 
 ### [LinguaCity](https://github.com/anhh76612-ops/LinguaCity)
+An ongoing project exploring gamified language learning and interactive 3D environments.
 
-A gamified TOEIC learning application that connects an Android client, a Spring Boot backend, and a Three.js city environment embedded in a WebView.
-
-**Areas explored:** Android application structure, mobile–backend communication, Android–WebView state exchange, and interactive 3D environments.
-
-**3D terrain experiments:**
-- [Demo 1 — Town terrain and city layout](https://github.com/anhh76612-ops/LinguaCity/tree/main/demo_linguacity): terrain previews, road drawing, terrain shaping, and building placement experiments.
-- [Demo 2 — Stylized terrain editor](https://github.com/anhh76612-ops/LinguaCity/tree/main/demo_linguacity_2): a heightfield-based terrain prototype exploring chunked meshes, slope and cliff forms, brush editing, adjustable parameters, automated tests, and GLB export for Blender inspection.
-
-**Focus:** Kotlin · Jetpack Compose · Java · Spring Boot · PostgreSQL · Three.js · TypeScript · Blender
+Current work includes terrain generation and editing, procedural geometry, rendering experiments, and asset workflows involving Blender and Three.js.
 
 ### [HandGameController](https://github.com/anhh76612-ops/HandGameController)
+An experimental hand-gesture control system for game interaction.
 
-A Windows application that uses webcam-based hand tracking to control browser games through gestures. It combines hand-landmark tracking, gesture interpretation, visual diagnostics, and mouse/keyboard input.
+The project explores hand tracking, gesture processing, input mapping, and visual debugging using computer vision technologies.
 
-**Focus:** Python · OpenCV · MediaPipe · NumPy · PySide6 · Real-time interaction
+### [Old Book Marketplace](https://github.com/anhh76612-ops)
+A used-book marketplace project focused on application development and backend integration.
+
+Working with Java, Spring Boot, Thymeleaf, SQL Server, and related web technologies.
 
 ### [Personal AI OS](https://github.com/anhh76612-ops/Personal-AI-OS)
+A personal productivity system under development.
 
-A personal productivity and activity-tracking system for Windows, designed to help answer: “What am I doing?”, “What should I do next?”, and “What is getting in my way?”
+The current foundation focuses on data organization and planning. AI-powered capabilities are part of the future development direction.
 
-The V1 scope is organized around core data management, activity tracking, and planning. AI capabilities are planned for later stages, following a **data-before-AI** approach that prioritizes collecting real usage data before introducing AI-driven analysis.
+## Technologies
 
-**Focus:** Python · SQLite · PySide6 · Modular Architecture · Data Modeling
+**Languages & Development**
+- Kotlin, Java, Python
+- JavaScript, TypeScript
+- SQL
 
-### [OldBook Marketplace](https://github.com/anhh76612-ops/oldbook-marketplace)
+**Frameworks & Libraries**
+- Android, Jetpack Compose
+- Spring Boot
+- Three.js
+- OpenCV, MediaPipe
 
-An academic team project for a multi-vendor second-hand bookstore marketplace. The system covers book listings, stores, orders, role-based access, payment workflows, and operational dashboards.
+**Tools**
+- Git & GitHub
+- Blender
+- IntelliJ IDEA
+- Android Studio
 
-**Focus:** Java · Spring Boot · Thymeleaf · SQL Server · Spring Security
+I use these technologies across projects and learning experiments, with different levels of practical experience.
 
-## Other Projects
+## Currently Learning
 
-- [Self-Defeating-Dungeon](https://github.com/anhh76612-ops/Self-Defeating-Dungeon) — a Python game project exploring search and pathfinding algorithms.
-- [8 Puzzle Visualizer](https://github.com/anhh76612-ops/8_puzzle_visualizer) — a small project for visualizing search algorithms on the 8-puzzle problem.
-
-## Learning Principles
-
-- Understand the fundamentals behind tools and frameworks.
-- Build in small, testable steps and keep technical decisions traceable.
-- Treat debugging and evaluation as part of development, not as an afterthought.
-- Use AI as a development aid while continuing to build independent engineering skills.
+- Software design principles and maintainable architecture
+- Deeper understanding of object-oriented programming and debugging
+- AI and machine learning fundamentals
+- 3D graphics, procedural modeling, and interactive rendering
 
 ---
 
-<p align="center">
-  Thanks for visiting my profile!
-</p>
+*Learning by building, experimenting, and understanding the systems behind the code.*
