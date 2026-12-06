@@ -47,7 +47,7 @@ A gamified TOEIC learning application that connects an Android client, a Spring 
 
 **3D terrain experiments:**
 - [Demo 1 — Town terrain and city layout](https://github.com/anhh76612-ops/LinguaCity/tree/main/demo_linguacity): terrain previews, road drawing, terrain shaping, and building placement experiments.
-- [Demo 2 — Stylized terrain editor](https://github.com/anhh76612-ops/LinguaCity/tree/main/demo_linguacity_2): a heightfield-based terrain prototype exploring chunked meshes, slope and cliff forms, brush editing, adjustable parameters, automated tests, and Blender interchange.
+- [Demo 2 — Stylized terrain editor](https://github.com/anhh76612-ops/LinguaCity/tree/main/demo_linguacity_2): a heightfield-based terrain prototype exploring chunked meshes, slope and cliff forms, brush editing, adjustable parameters, automated tests, and GLB export for Blender inspection.
 
 **Focus:** Kotlin · Jetpack Compose · Java · Spring Boot · PostgreSQL · Three.js · TypeScript · Blender
 
@@ -61,7 +61,7 @@ A Windows application that uses webcam-based hand tracking to control browser ga
 
 A personal productivity and activity-tracking system for Windows, designed to help answer: “What am I doing?”, “What should I do next?”, and “What is getting in my way?”
 
-The current V1 foundation focuses on core data management, activity tracking, and planning. AI capabilities are planned for later stages, following a **data-before-AI** approach.
+The V1 scope is organized around core data management, activity tracking, and planning. AI capabilities are planned for later stages, following a **data-before-AI** approach that prioritizes collecting real usage data before introducing AI-driven analysis.
 
 **Focus:** Python · SQLite · PySide6 · Modular Architecture · Data Modeling
 
